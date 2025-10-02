@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>💪 My Fitness Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>💪 Fitness Tracker</h1>
+
+    <!-- Workout Form -->
+    <form id="workout-form">
+      <input type="text" id="exercise" placeholder="🏃 Exercise Name" required />
+      <input type="number" id="duration" placeholder="⏱ Duration (minutes)" required />
+      <select id="type" required>
+        <option value="" disabled selected>🧠 Select Type</option>
+        <option value="cardio">Cardio</option>
+        <option value="strength">Strength</option>
+        <option value="flexibility">Flexibility</option>
+      </select>
+      <button type="submit">➕ Add Workout</button>
+    </form>
+
+    <!-- Workout List -->
+    <div id="workout-list">
+      <h2>📋 Your Workouts</h2>
+      <ul id="list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
